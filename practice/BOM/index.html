@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+      height: 2000px; /* Just to allow scrolling */
+      font-family: sans-serif;
+    }
+
+    #backToTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      padding: 10px 15px;
+      background-color: #333;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      display: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    </style>
+</head>
+<body>
+    <!-- ### 11. **Open a New Window**
+
+**Task:** Add a button that opens Google in a new window.
+
+**Hint:** Learn `window.open('https://google.com')`. -->
+<section>
+    <button id="openBtn">Open Google</button>
+</section>
+
+<!-- ### 12. **Set and Clear Interval**
+
+**Task:** Build a stopwatch with Start, Stop, and Reset buttons.
+
+**Hint:** Use `setInterval`, `clearInterval`, and number updates in the DOM. -->
+
+<section>
+    <div id="time">0</div>
+    <button id="startBtn">Start Button</button>
+    <button id="stopBtn">Stop Button</button>
+    <button id="resetBtn">Reset Button</button>
+</section>
+
+<!-- ### 13. **Browser Info Display**
+
+**Task:** Show the user's browser name, platform, and screen resolution.
+
+**Hint:** Use `navigator.userAgent`, `navigator.platform`, and `screen.width/height`. -->
+<section>
+    <p>platform: <span id="platform"></span></p>
+    <p>browser Name: <span id="userName"></span></p>
+    <p>screen Resolution <span id="screenResolution"></span></p>
+</section>
+
+<!-- ### 14. **Scroll Event**
+
+**Task:** Show a “Back to Top” button when the user scrolls down.
+
+**Hint:** Use `window.scrollY` and `window.scrollTo`. -->
+<section>
+      <button id="backToTopBtn">↑ Back to Top</button>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
